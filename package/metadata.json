@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [ { "Name": "flesheatingbug" } ],
+        "Category": "Windows and Tasks",
+        "Description": "Icons-only task manager with transparent task backgrounds",
+        "Icon": "preferences-system-windows",
+        "Id": "org.flesheatingbug.harbourtasks",
+        "License": "GPL-2.0-or-later",
+        "Name": "Harbour Tasks",
+        "Version": "1.1.0",
+        "Website": "https://github.com/flesheatingbug/harbourtasks"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [ "org.kde.plasma.multitasking" ]
+}

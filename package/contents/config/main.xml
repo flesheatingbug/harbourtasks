@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- pinned apps -->
+    <entry name="launchers" type="StringList"><default>preferred://filemanager,preferred://browser</default></entry>
+
+    <!-- Appearance -->
+    <entry name="iconSize" type="Int"><default>90</default></entry>
+    <entry name="itemLength" type="Int"><default>110</default></entry>
+    <entry name="spacing" type="Int"><default>2</default></entry>
+    <entry name="indicatorStyle" type="Int"><default>3</default></entry>
+    <entry name="indicatorPosition" type="Int"><default>0</default></entry>
+    <entry name="indicatorUseAccent" type="Bool"><default>true</default></entry>
+    <entry name="indicatorColor" type="Color"><default>#3daee9</default></entry>
+    <entry name="showRunningIndicator" type="Bool"><default>true</default></entry>
+    <entry name="hoverHighlight" type="Bool"><default>true</default></entry>
+    <entry name="hoverOpacity" type="Int"><default>17</default></entry>
+    <entry name="activeBackground" type="Bool"><default>true</default></entry>
+    <entry name="activeOpacity" type="Int"><default>12</default></entry>
+    <entry name="highlightRadius" type="Int"><default>6</default></entry>
+    <entry name="showTooltips" type="Bool"><default>true</default></entry>
+    <entry name="showAttention" type="Bool"><default>true</default></entry>
+    <entry name="bounceOnLaunch" type="Bool"><default>true</default></entry>
+    <entry name="pressEffect" type="Bool"><default>true</default></entry>
+
+    <!-- Behavior -->
+    <entry name="groupMode" type="Int"><default>1</default></entry>
+    <entry name="groupClick" type="Int"><default>1</default></entry>
+    <entry name="sortMode" type="Int"><default>0</default></entry>
+    <entry name="middleClick" type="Int"><default>1</default></entry>
+    <entry name="wheelCycles" type="Bool"><default>true</default></entry>
+    <entry name="minimizeActiveOnClick" type="Bool"><default>true</default></entry>
+    <entry name="separateLaunchers" type="Bool"><default>false</default></entry>
+    <entry name="onlyCurrentScreen" type="Bool"><default>false</default></entry>
+    <entry name="onlyCurrentDesktop" type="Bool"><default>true</default></entry>
+    <entry name="onlyCurrentActivity" type="Bool"><default>true</default></entry>
+    <entry name="onlyMinimized" type="Bool"><default>false</default></entry>
+    <entry name="unhideOnAttention" type="Bool"><default>true</default></entry>
+
+    <!-- Updates -->
+    <entry name="autoCheckUpdates" type="Bool"><default>true</default></entry>
+    <entry name="autoInstallUpdates" type="Bool"><default>true</default></entry>
+  </group>
+</kcfg>
