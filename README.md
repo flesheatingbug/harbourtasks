@@ -1,5 +1,7 @@
 # Harbour Tasks
 
+🌐 **Website:** https://flesheatingbug.github.io/harbourtasks/
+
 An icons-only task manager widget for **KDE Plasma 6**, made for the Harbour theme on CachyOS.
 Running apps have **no grey box behind them**. You only get a soft highlight on hover and a faint tint on the active app, and both can be adjusted or turned off.
 
