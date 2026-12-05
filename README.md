@@ -26,7 +26,7 @@ From source: `git clone` this repo and run `sh install.sh`.
 
 ## Features
 
-- Transparent task backgrounds, with an optional hover highlight and active-app tint (strength and corner radius adjustable)
+- Transparent task backgrounds, with an optional hover highlight and a tint for the active app and other open apps (strength and corner radius adjustable)
 - Optional indicator: pill, full-width line or dot, at the top or bottom, in your accent colour or a custom one (off by default)
 - Pulses orange when an app needs attention; bounces while an app is starting
 - Grouping by program: click to cycle through its windows, or show a list of them

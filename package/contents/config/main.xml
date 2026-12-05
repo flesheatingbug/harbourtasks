@@ -20,6 +20,7 @@
     <entry name="hoverOpacity" type="Int"><default>17</default></entry>
     <entry name="activeBackground" type="Bool"><default>true</default></entry>
     <entry name="activeOpacity" type="Int"><default>12</default></entry>
+    <entry name="runningBackground" type="Bool"><default>true</default></entry>
     <entry name="highlightRadius" type="Int"><default>6</default></entry>
     <entry name="showTooltips" type="Bool"><default>true</default></entry>
     <entry name="showAttention" type="Bool"><default>true</default></entry>

@@ -517,6 +517,7 @@ PlasmoidItem {
                         if (mouse.pressed && root.cfg.hoverHighlight) return Math.min(1, hover * 1.6);
                         if (mouse.containsMouse && root.cfg.hoverHighlight) return hover;
                         if (task.isActive && root.cfg.activeBackground) return root.cfg.activeOpacity / 100;
+                        if (task.isRunning && root.cfg.runningBackground) return root.cfg.activeOpacity / 100;
                         return 0;
                     }
                     Behavior on opacity { enabled: !task.attention; NumberAnimation { duration: Kirigami.Units.shortDuration } }

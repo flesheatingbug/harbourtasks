@@ -18,6 +18,7 @@ KCM.SimpleKCM {
     property alias cfg_hoverOpacity: hoverOpacity.value
     property alias cfg_activeBackground: activeBackground.checked
     property alias cfg_activeOpacity: activeOpacity.value
+    property alias cfg_runningBackground: runningBackground.checked
     property alias cfg_highlightRadius: highlightRadius.value
     property alias cfg_showTooltips: showTooltips.checked
     property alias cfg_showAttention: showAttention.checked
@@ -89,9 +90,10 @@ KCM.SimpleKCM {
             QQC2.Label { text: hoverOpacity.value + "%" }
         }
         QQC2.CheckBox { id: activeBackground; text: i18n("Tint the active app's background") }
+        QQC2.CheckBox { id: runningBackground; text: i18n("Give open apps the same tint") }
         RowLayout {
-            Kirigami.FormData.label: i18n("Active tint strength:")
-            enabled: activeBackground.checked
+            Kirigami.FormData.label: i18n("Tint strength:")
+            enabled: activeBackground.checked || runningBackground.checked
             QQC2.Slider { id: activeOpacity; from: 2; to: 40; stepSize: 1; Layout.preferredWidth: Kirigami.Units.gridUnit * 10 }
             QQC2.Label { text: activeOpacity.value + "%" }
         }
