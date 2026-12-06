@@ -8,7 +8,7 @@
         "Id": "org.flesheatingbug.harbourtasks",
         "License": "GPL-2.0-or-later",
         "Name": "Harbour Tasks",
-        "Version": "1.2.0",
+        "Version": "1.2.1",
         "Website": "https://github.com/flesheatingbug/harbourtasks"
     },
     "X-Plasma-API-Minimum-Version": "6.0",

@@ -283,27 +283,6 @@ PlasmoidItem {
             }
         }
 
-        PlasmaExtras.MenuItem { separator: true; visible: !root.menuIsLauncher }
-
-        PlasmaExtras.MenuItem {
-            visible: !root.menuIsLauncher && !root.menuIsGroup
-            text: root.menuIsMinimized ? i18n("Restore") : i18n("Minimize")
-            icon: root.menuIsMinimized ? "window-restore" : "window-minimize"
-            onClicked: tasksModel.requestToggleMinimized(tasksModel.makeModelIndex(root.menuRow))
-        }
-        PlasmaExtras.MenuItem {
-            visible: !root.menuIsLauncher && !root.menuIsGroup
-            text: root.menuIsMaximized ? i18n("Restore Size") : i18n("Maximize")
-            icon: root.menuIsMaximized ? "window-restore" : "window-maximize"
-            onClicked: tasksModel.requestToggleMaximized(tasksModel.makeModelIndex(root.menuRow))
-        }
-        PlasmaExtras.MenuItem {
-            visible: !root.menuIsLauncher
-            text: root.menuIsGroup ? i18n("Close All Windows") : i18n("Close Window")
-            icon: "window-close"
-            onClicked: tasksModel.requestClose(tasksModel.makeModelIndex(root.menuRow))
-        }
-
         PlasmaExtras.MenuItem { separator: true }
 
         PlasmaExtras.MenuItem {
@@ -325,6 +304,27 @@ PlasmoidItem {
             icon: "configure"
             onClicked: Plasmoid.internalAction("configure").trigger()
         }
+        PlasmaExtras.MenuItem { separator: true; visible: !root.menuIsLauncher }
+
+        PlasmaExtras.MenuItem {
+            visible: !root.menuIsLauncher && !root.menuIsGroup
+            text: root.menuIsMinimized ? i18n("Restore") : i18n("Minimize")
+            icon: root.menuIsMinimized ? "window-restore" : "window-minimize"
+            onClicked: tasksModel.requestToggleMinimized(tasksModel.makeModelIndex(root.menuRow))
+        }
+        PlasmaExtras.MenuItem {
+            visible: !root.menuIsLauncher && !root.menuIsGroup
+            text: root.menuIsMaximized ? i18n("Restore Size") : i18n("Maximize")
+            icon: root.menuIsMaximized ? "window-restore" : "window-maximize"
+            onClicked: tasksModel.requestToggleMaximized(tasksModel.makeModelIndex(root.menuRow))
+        }
+        PlasmaExtras.MenuItem {
+            visible: !root.menuIsLauncher
+            text: root.menuIsGroup ? i18n("Close All Windows") : i18n("Close Window")
+            icon: "window-close"
+            onClicked: tasksModel.requestClose(tasksModel.makeModelIndex(root.menuRow))
+        }
+
     }
 
     // ---------------------------------------------------------- group popup
